@@ -1,0 +1,8 @@
+{
+  "branching": {
+    "work": "direct",
+    "merge": "squash",
+    "pullRequest": "none",
+    "remote": "origin"
+  }
+}
