@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:47:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:15:05 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Exklusive Leinwände zu Ehren der ewigen 24</title>
-      <link>https://www.aev-panther.de/artikel/exklusive-leinwaende-zu-ehren-der-ewigen-24/01a121de-4b30-7060-81fa-63af160b0be6</link>
-      <description>Am Freitag, 16. Oktober 2026 wird im Curt-Frenzel-Stadion eine ganz besondere Nummer unter das Hallendach gezogen: Vor dem Heimspiel gegen die Adler Mannheim ehren wir unsere ewige Nummer 24, T.J. Tre…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/exklusive-leinwaende-zu-ehren-der-ewigen-24/01a121de-4b30-7060-81fa-63af160b0be6</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a121de-4b30-7060-81fa-63af160b0be6.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 10 Oct 2026 17:00:00 +0200</pubDate>
-    </item>
     <item>
       <title>Erstes Sechs-Punkte-Wochenende!</title>
       <link>https://www.aev-panther.de/artikel/erstes-sechs-punkte-wochenende/01a12a9b-50ba-7589-8ccd-d4c6b54e7517</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-erwarten-die-iserlohn-roosters/01a26492-e023-701a-89c6-ba6e5cf383f5</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a26492-e023-701a-89c6-ba6e5cf383f5.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sun, 13 Dec 2026 09:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Zurück in der Erfolgsspur!</title>
+      <link>https://www.aev-panther.de/artikel/zurueck-in-der-erfolgsspur/01a2708f-23d6-7138-a5e5-fb59afac0f5f</link>
+      <description>Ersatzgeschwächte Augsburger Panther haben nach zwei Niederlagen in Folge in der PENNY DEL wieder einen Sieg eingefahren. Gegen formstarke Iserlohn Roosters siegte der AEV nicht unverdient mit 5:3. Di…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/zurueck-in-der-erfolgsspur/01a2708f-23d6-7138-a5e5-fb59afac0f5f</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a2708f-23d6-7138-a5e5-fb59afac0f5f.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 13 Dec 2026 21:46:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
