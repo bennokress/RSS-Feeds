@@ -144,18 +144,7 @@ python "Feed Name/scraper.py"
 
 ## Committen und pushen
 
-Code-Änderungen werden über den Skill `commit-workflow` committet. Nicht von Hand, damit Bauen, Testen,
-Linten und die Form des Titels bei jedem Commit gleich ablaufen. Die Regel für Branches steht
-maschinenlesbar in `.claude/commit.json` unter `branching`. `commit.sh` und `finish.py` aus
-`commit-workflow` setzen sie durch.
-
-**In diesem Projekt wird direkt auf `main` gearbeitet.** Das ist eine bewusste Ausnahme von
-der Regel, Feature-Branches zu nutzen. Gepusht wird trotzdem nur auf ausdrückliche Anweisung.
-
-**Nie ohne ausdrückliche Genehmigung auf einen geschützten Branch.** Geschützt sind `main`,
-`master`, `develop` und `release/*`. Weder ein Push noch ein `--force-with-lease` geht dorthin ohne
-Genehmigung, und die gilt nur für diesen einen Fall. Eine Basis wechselt ein Branch nur mit Ja
-des Betreuers, auch wenn die Erkennung sicher wirkt. Ausgenommen ist sein Ziel, wohin der Pull
-Request am Ende geht: Ist die Basis dort gemergt, zieht `finish.py follow` ihn ohne Rückfrage
-dorthin nach. Für das Wiki gilt das nicht, dort wird am
-selben Tag direkt gepusht.
+Committet wird über den Skill `commit-workflow`. Er gilt ab der ersten Änderung, nicht erst beim
+Commit: Steht in `.claude/commit.json` unter `branching` `"work": "feature"`, legt die Session
+ihren Branch an, bevor sie die erste Datei ändert. Wie ein Branch heißt, wie er zurückkommt und wie
+ein Issue endet, steht dort unter `branching` und im Skill `commit-workflow`.
