@@ -12,53 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:43:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:35:13 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Aroma-Link Diffuser</title>
-      <link>https://homey.app/a/com.aroma-link</link>
-      <description>Let your home smell great, automatically</description>
-      <author>noreply@homey.app (Robert Cristofoli)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.aroma-link</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.aroma-link/7/569ddfbb-8b5b-4a29-93cf-d265be3c2b1d/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 13 Nov 2026 13:11:40 +0100</pubDate>
-    </item>
-    <item>
-      <title>Christmas Countdown</title>
-      <link>https://homey.app/a/com.simplepc.christmascountdown</link>
-      <description>Count down the sleeps until Christmas right on your dashboard.</description>
-      <author>noreply@homey.app (Simon Salvin)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.simplepc.christmascountdown</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.simplepc.christmascountdown/2/9eda3ecf-ce82-439f-b5bd-73e42860973f/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 13 Nov 2026 15:08:33 +0100</pubDate>
-    </item>
-    <item>
-      <title>BSK Zephyr</title>
-      <link>https://homey.app/a/com.bskhvac</link>
-      <description>Fresh air with heat recovery, on autopilot</description>
-      <author>noreply@homey.app (Branislav Jenči)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.bskhvac</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.bskhvac/1/5083c78c-bddb-4467-8cf9-766daf1a32ea/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 13 Nov 2026 15:08:33 +0100</pubDate>
-    </item>
-    <item>
-      <title>La Marzocco</title>
-      <link>https://homey.app/a/nl.unscripted.lamarzocco</link>
-      <description>Your coffee routine, automated</description>
-      <author>noreply@homey.app (Unscripted)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.unscripted.lamarzocco</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.unscripted.lamarzocco/11/c41fb198-3274-4e86-8927-622908787425/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 13 Nov 2026 17:08:53 +0100</pubDate>
-    </item>
-    <item>
-      <title>Rointe</title>
-      <link>https://homey.app/a/com.simplepc.rointe</link>
-      <description>Warm rooms, exactly when you want them.</description>
-      <author>noreply@homey.app (Simon Salvin)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.simplepc.rointe</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.simplepc.rointe/11/470f131a-77ac-4428-9e55-1fe2cab34ff6/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 16 Nov 2026 11:09:44 +0100</pubDate>
-    </item>
     <item>
       <title>Fuel Prices UK</title>
       <link>https://homey.app/a/com.simon.fuelpricesuk</link>
@@ -463,6 +418,51 @@
       <guid isPermaLink="false">https://homey.app/a/io.github.timpan8.blebodyscale</guid>
       <enclosure url="https://apps.homeycdn.net/app/io.github.timpan8.blebodyscale/4/4ead3907-54ae-4a96-b120-b2bce199b58d/assets/images/large.jpg" length="0" type="image/jpeg"/>
       <pubDate>Fri, 11 Dec 2026 18:43:40 +0100</pubDate>
+    </item>
+    <item>
+      <title>Timeular</title>
+      <link>https://homey.app/a/be.lemer.timeular</link>
+      <description>Turn a die, set the scene.</description>
+      <author>noreply@homey.app (Christian Lemer)</author>
+      <guid isPermaLink="false">https://homey.app/a/be.lemer.timeular</guid>
+      <enclosure url="https://apps.homeycdn.net/app/be.lemer.timeular/2/c225a5eb-abbb-4c94-a8f5-f1d6d1582556/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:35:09 +0100</pubDate>
+    </item>
+    <item>
+      <title>Toyota</title>
+      <link>https://homey.app/a/com.toyota</link>
+      <description>Your car's charge, range and whereabouts, ready for your Flows</description>
+      <author>noreply@homey.app (Rene M.)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.toyota</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.toyota/2/dbe8bbac-c472-4bd7-be4f-984b3e499e6b/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:35:09 +0100</pubDate>
+    </item>
+    <item>
+      <title>Tibber Grid Rewards</title>
+      <link>https://homey.app/a/io.github.marlark.tibbergridrewards</link>
+      <description>Get paid when your car and battery help the grid</description>
+      <author>noreply@homey.app (Ted Dÿring)</author>
+      <guid isPermaLink="false">https://homey.app/a/io.github.marlark.tibbergridrewards</guid>
+      <enclosure url="https://apps.homeycdn.net/app/io.github.marlark.tibbergridrewards/6/5b2ea480-9cf4-415c-87a0-0a553506efde/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:35:09 +0100</pubDate>
+    </item>
+    <item>
+      <title>Android Control</title>
+      <link>https://homey.app/a/com.android.adb</link>
+      <description>Control your Android phone or tablet from Homey</description>
+      <author>noreply@homey.app (Martijn Poppen)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.android.adb</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.android.adb/9/e11565a5-843d-4399-95c8-647dc214766d/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:35:09 +0100</pubDate>
+    </item>
+    <item>
+      <title>GrowPlan</title>
+      <link>https://homey.app/a/mobile.growplan</link>
+      <description>Your grow journal, filled in by the sensors you already have</description>
+      <author>noreply@homey.app (DobleSurLabs LLC)</author>
+      <guid isPermaLink="false">https://homey.app/a/mobile.growplan</guid>
+      <enclosure url="https://apps.homeycdn.net/app/mobile.growplan/2/91a60558-ed3f-4619-8732-74ba7c63a78e/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 15 Dec 2026 05:35:09 +0100</pubDate>
     </item>
   </channel>
 </rss>
