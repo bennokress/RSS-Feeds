@@ -1,8 +1,12 @@
 {
+  "prefix": {
+    "mode": "none"
+  },
   "branching": {
     "work": "direct",
     "merge": "squash",
     "pullRequest": "none",
     "remote": "origin"
-  }
+  },
+  "lint": false
 }
