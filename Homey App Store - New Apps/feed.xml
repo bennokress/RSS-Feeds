@@ -12,26 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:23:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:04:20 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Komobi Moto</title>
-      <link>https://homey.app/a/com.komobimoto</link>
-      <description>Keep an eye on your motorcycle with your Komobi Moto GPS tracker</description>
-      <author>noreply@homey.app (Stefan Simon)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.komobimoto</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.komobimoto/4/2f120fce-f5ae-4af1-9643-7efa3fadbd0a/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 23 Nov 2026 11:09:13 +0100</pubDate>
-    </item>
-    <item>
-      <title>Resol VBus</title>
-      <link>https://homey.app/a/nl.monkeysoft.resol</link>
-      <description>Read Resol solar and heating controllers (DeltaSol and others) via a KM2, DL2, DL3 or VBus/LAN adapter.</description>
-      <author>noreply@homey.app (Stèphan Eizinga (MonkeySoft))</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.monkeysoft.resol</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.monkeysoft.resol/4/0944b49a-6019-4219-b992-f543bc79be0a/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 23 Nov 2026 11:09:13 +0100</pubDate>
-    </item>
     <item>
       <title>FreeKiosk</title>
       <link>https://homey.app/a/app.freekiosk</link>
@@ -463,6 +445,24 @@
       <guid isPermaLink="false">https://homey.app/a/com.vandecraats.airone</guid>
       <enclosure url="https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/assets/images/large.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 16 Dec 2026 14:23:26 +0100</pubDate>
+    </item>
+    <item>
+      <title>Davis Vantage WeatherLink</title>
+      <link>https://homey.app/a/nl.tieleman.weatherlink</link>
+      <description>Read Davis Vantage Pro2 and Vantage Vue via WeatherLink Live or Cloud v2.</description>
+      <author>noreply@homey.app (Mathijs Tieleman)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.tieleman.weatherlink</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.tieleman.weatherlink/5/28acc5cc-3093-4e1d-9bd1-92fbcb8b2e8c/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 23:04:17 +0100</pubDate>
+    </item>
+    <item>
+      <title>HEMS</title>
+      <link>https://homey.app/a/se.andreas.hems</link>
+      <description>Let HEMS control your home battery, whatever the brand</description>
+      <author>noreply@homey.app (PowerGravio -)</author>
+      <guid isPermaLink="false">https://homey.app/a/se.andreas.hems</guid>
+      <enclosure url="https://apps.homeycdn.net/app/se.andreas.hems/30/74d28b01-3df7-4555-8ffe-195dc3f8c180/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 23:04:17 +0100</pubDate>
     </item>
   </channel>
 </rss>
