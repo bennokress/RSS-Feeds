@@ -12,26 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:58:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:23:28 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>WARP Charger</title>
-      <link>https://homey.app/a/com.andresensoft.warp</link>
-      <description>Charge with sunshine, steered by Homey</description>
-      <author>noreply@homey.app (Lars Andresen)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.andresensoft.warp</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.andresensoft.warp/2/ebe3aacd-3a83-4440-ba83-4342e19bd85d/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 19 Nov 2026 19:09:49 +0100</pubDate>
-    </item>
-    <item>
-      <title>InfraRed Toolkit</title>
-      <link>https://homey.app/a/com.zperx.infrared</link>
-      <description>Get your InfraRed to the next level</description>
-      <author>noreply@homey.app (ZperX .)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.zperx.infrared</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.zperx.infrared/4/46464a75-0eea-4f74-aa0c-49765977315f/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 23 Nov 2026 11:09:13 +0100</pubDate>
-    </item>
     <item>
       <title>Komobi Moto</title>
       <link>https://homey.app/a/com.komobimoto</link>
@@ -463,6 +445,24 @@
       <guid isPermaLink="false">https://homey.app/a/com.yotoplay</guid>
       <enclosure url="https://apps.homeycdn.net/app/com.yotoplay/4/d1ef1f54-70c2-4fe7-8a00-d2d33240a180/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>Daily Rhythm</title>
+      <link>https://homey.app/a/com.andresensoft.dailyrhythm</link>
+      <description>Learns your routines and tells your Flows in advance</description>
+      <author>noreply@homey.app (Lars Andresen)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.andresensoft.dailyrhythm</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.andresensoft.dailyrhythm/2/ca7136a0-3d6e-4258-b27b-a72b6036e620/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 14:23:26 +0100</pubDate>
+    </item>
+    <item>
+      <title>Airone, Wave &amp; EICO</title>
+      <link>https://homey.app/a/com.vandecraats.airone</link>
+      <description>Control your RF downdraft hood with Homey</description>
+      <author>noreply@homey.app (Enrico van de Craats)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.vandecraats.airone</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.vandecraats.airone/2/4dedf44d-84f9-45e5-a042-3a0359cc8e26/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 14:23:26 +0100</pubDate>
     </item>
   </channel>
 </rss>
