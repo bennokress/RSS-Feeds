@@ -12,89 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:35:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:58:49 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Fuel Prices UK</title>
-      <link>https://homey.app/a/com.simon.fuelpricesuk</link>
-      <description>Live prices from every UK forecourt, so you always fill up for less.</description>
-      <author>noreply@homey.app (Simon Salvin)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.simon.fuelpricesuk</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.simon.fuelpricesuk/7/18da83f5-8bff-4df8-b126-216a3a6f7268/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 16 Nov 2026 15:21:25 +0100</pubDate>
-    </item>
-    <item>
-      <title>TV Parental Control</title>
-      <link>https://homey.app/a/no.salhus.foreldrestyring</link>
-      <description>Daily TV time limits for your kids, set from your phone.</description>
-      <author>noreply@homey.app (Erik Salhus)</author>
-      <guid isPermaLink="false">https://homey.app/a/no.salhus.foreldrestyring</guid>
-      <enclosure url="https://apps.homeycdn.net/app/no.salhus.foreldrestyring/4/b427318d-84f7-4ca1-9f26-d95e78a3d3fe/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 16 Nov 2026 15:21:25 +0100</pubDate>
-    </item>
-    <item>
-      <title>Værmeldingen</title>
-      <link>https://homey.app/a/no.vaermeldingen</link>
-      <description>The complete weather app for Norway</description>
-      <author>noreply@homey.app (Thomas Jahnsen)</author>
-      <guid isPermaLink="false">https://homey.app/a/no.vaermeldingen</guid>
-      <enclosure url="https://apps.homeycdn.net/app/no.vaermeldingen/26/524fbf0d-663f-4471-ad10-d44920499380/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 16 Nov 2026 15:21:25 +0100</pubDate>
-    </item>
-    <item>
-      <title>PoolWise</title>
-      <link>https://homey.app/a/com.roypedrinis.poolwise</link>
-      <description>Smart pool automation: filtration, speeds, chlorinator, pH and frost protection.</description>
-      <author>noreply@homey.app (Roy PEDRINIS)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.roypedrinis.poolwise</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.roypedrinis.poolwise/2/6bbdffbe-2f80-47a7-ba38-047f70633705/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 16 Nov 2026 17:09:32 +0100</pubDate>
-    </item>
-    <item>
-      <title>AirWise</title>
-      <link>https://homey.app/a/com.roypedrinis.airwise</link>
-      <description>Smart ventilation that follows the season, the weather and your home</description>
-      <author>noreply@homey.app (Roy PEDRINIS)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.roypedrinis.airwise</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.roypedrinis.airwise/2/fd19d8f2-728d-49b9-b6f5-ad9e693c876a/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 16 Nov 2026 17:09:32 +0100</pubDate>
-    </item>
-    <item>
-      <title>Frameo</title>
-      <link>https://homey.app/a/com.roue.frameo</link>
-      <description>Memories for your photo frame</description>
-      <author>noreply@homey.app (Vincent Roué)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.roue.frameo</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.roue.frameo/4/351f8965-d6eb-4947-ad30-1d335134ebea/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 16 Nov 2026 17:09:32 +0100</pubDate>
-    </item>
-    <item>
-      <title>Wolf SmartSet</title>
-      <link>https://homey.app/a/com.wolf.smartset</link>
-      <description>Your heat pump, finally out in the open</description>
-      <author>noreply@homey.app (Henri Apperloo)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.wolf.smartset</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.wolf.smartset/4/b7758022-687f-4e06-8aeb-afa84ae73cdd/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 16 Nov 2026 19:10:02 +0100</pubDate>
-    </item>
-    <item>
-      <title>SENSY-ONE</title>
-      <link>https://homey.app/a/com.sensy-one</link>
-      <description>Reliable sensing for your smart home.</description>
-      <author>noreply@homey.app (SENSY-ONE)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.sensy-one</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.sensy-one/7/642ed064-175a-4648-9240-aec464867402/assets/images/sensy-one-family-large.png" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 18 Nov 2026 23:07:24 +0100</pubDate>
-    </item>
-    <item>
-      <title>MACO</title>
-      <link>https://homey.app/a/eu.maco</link>
-      <description>Technology in motion</description>
-      <author>noreply@homey.app (Mayer &amp; Co Beschläge GmbH)</author>
-      <guid isPermaLink="false">https://homey.app/a/eu.maco</guid>
-      <enclosure url="https://apps.homeycdn.net/app/eu.maco/4/7d7efefc-1fce-4a86-a5e5-20eb6b5926cd/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 18 Nov 2026 23:07:24 +0100</pubDate>
-    </item>
     <item>
       <title>WARP Charger</title>
       <link>https://homey.app/a/com.andresensoft.warp</link>
@@ -463,6 +382,87 @@
       <guid isPermaLink="false">https://homey.app/a/mobile.growplan</guid>
       <enclosure url="https://apps.homeycdn.net/app/mobile.growplan/2/91a60558-ed3f-4619-8732-74ba7c63a78e/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Tue, 15 Dec 2026 05:35:09 +0100</pubDate>
+    </item>
+    <item>
+      <title>Smart Stack</title>
+      <link>https://homey.app/a/com.acoomans.smartstack</link>
+      <description>See active devices and alerts at a glance</description>
+      <author>noreply@homey.app (Arnaud Coomans)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.acoomans.smartstack</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.acoomans.smartstack/1/59c33b82-9e0c-4502-8e24-0e19b0e27da0/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>Zengge</title>
+      <link>https://homey.app/a/com.kenp.lednetwf</link>
+      <description>Colour your room with light that follows your mood.</description>
+      <author>noreply@homey.app (Timo Engelberth)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.kenp.lednetwf</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.kenp.lednetwf/2/0561c373-382b-4236-a653-725ae218409e/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>MHCOZY</title>
+      <link>https://homey.app/a/net.franceweb.mhcozy</link>
+      <description>Automate garage doors, lights, actuators and appliances with affordable relay switches and dry-contact modules</description>
+      <author>noreply@homey.app (NovaCore Labs)</author>
+      <guid isPermaLink="false">https://homey.app/a/net.franceweb.mhcozy</guid>
+      <enclosure url="https://apps.homeycdn.net/app/net.franceweb.mhcozy/18/d426214c-38e6-437b-8f71-f5d844afaa2d/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>Mahlkönig Sync</title>
+      <link>https://homey.app/a/nl.stefanrenne.mahlkonig-sync</link>
+      <description>Every grind and every shot, tracked for you.</description>
+      <author>noreply@homey.app (Stefan Renne)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.stefanrenne.mahlkonig-sync</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.stefanrenne.mahlkonig-sync/2/57caa305-dacf-4f1b-8d4a-a9b21b8114ab/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>Wallbox EV</title>
+      <link>https://homey.app/a/nl.luukschakenraad.wallbox</link>
+      <description>Know why your Wallbox charges or waits</description>
+      <author>noreply@homey.app (Luuk Schakenraad)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.luukschakenraad.wallbox</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.luukschakenraad.wallbox/3/ad07c54c-07b9-4cba-bee1-9c729b66f30c/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>Sentinels</title>
+      <link>https://homey.app/a/com.gpm.sentinels</link>
+      <description>Observes existing devices and turns capability updates into activity, cycles, energy and statistics. Read-only — it never controls the devices it monitors.</description>
+      <author>noreply@homey.app (Gabriel Pedrosa Machado)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.gpm.sentinels</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.gpm.sentinels/15/91d25926-e353-4022-a57e-9e77f607d539/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>Jaguar &amp; Land Rover</title>
+      <link>https://homey.app/a/com.vandecraats.jlr-datahub</link>
+      <description>Monitor your vehicle through the official JLR Data Hub</description>
+      <author>noreply@homey.app (Enrico van de Craats)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.vandecraats.jlr-datahub</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.vandecraats.jlr-datahub/2/d801b30b-e481-4439-a88a-0250fe5a35a8/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>BanlanX</title>
+      <link>https://homey.app/a/com.ledhue.app</link>
+      <description>New experience of light control</description>
+      <author>noreply@homey.app (Sven Serlier)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.ledhue.app</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.ledhue.app/2/15cf2079-dfb3-4777-8e7b-e4ef31f2a4d3/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>Yoto</title>
+      <link>https://homey.app/a/com.yotoplay</link>
+      <description>The screen-free audio platform for children</description>
+      <author>noreply@homey.app (Ron van de Graaf)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.yotoplay</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.yotoplay/4/d1ef1f54-70c2-4fe7-8a00-d2d33240a180/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
     </item>
   </channel>
 </rss>
