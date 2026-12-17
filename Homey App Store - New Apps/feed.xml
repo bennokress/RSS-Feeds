@@ -12,17 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:04:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:31:46 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>FreeKiosk</title>
-      <link>https://homey.app/a/app.freekiosk</link>
-      <description>Bring your Android kiosk into your smart home and keep everyday controls within reach.</description>
-      <author>noreply@homey.app (Sébastien Castermans)</author>
-      <guid isPermaLink="false">https://homey.app/a/app.freekiosk</guid>
-      <enclosure url="https://apps.homeycdn.net/app/app.freekiosk/2/6dacef53-1844-4572-b571-b7115e9f8660/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 23 Nov 2026 15:09:23 +0100</pubDate>
-    </item>
     <item>
       <title>YAHLA Network Guard</title>
       <link>https://homey.app/a/com.v34.yahla</link>
@@ -463,6 +454,15 @@
       <guid isPermaLink="false">https://homey.app/a/se.andreas.hems</guid>
       <enclosure url="https://apps.homeycdn.net/app/se.andreas.hems/30/74d28b01-3df7-4555-8ffe-195dc3f8c180/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Wed, 16 Dec 2026 23:04:17 +0100</pubDate>
+    </item>
+    <item>
+      <title>Switcher Home</title>
+      <link>https://homey.app/a/il.co.switcher.home</link>
+      <description>Hot water, shutters, lights and air, ready when you are</description>
+      <author>noreply@homey.app (Idan Bush)</author>
+      <guid isPermaLink="false">https://homey.app/a/il.co.switcher.home</guid>
+      <enclosure url="https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 13:31:45 +0100</pubDate>
     </item>
   </channel>
 </rss>
