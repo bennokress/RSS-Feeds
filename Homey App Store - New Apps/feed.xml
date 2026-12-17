@@ -12,89 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:31:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:51:08 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>YAHLA Network Guard</title>
-      <link>https://homey.app/a/com.v34.yahla</link>
-      <description>Know when a stranger joins your network</description>
-      <author>noreply@homey.app (Peter Persson)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.v34.yahla</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.v34.yahla/5/f10c363b-fbfd-4524-9609-3041b920a391/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 23 Nov 2026 17:08:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Jablotron Cloud</title>
-      <link>https://homey.app/a/net.jablotron.api</link>
-      <description>Arm, disarm and keep an eye on your Jablotron alarm.</description>
-      <author>noreply@homey.app (Jakub H.)</author>
-      <guid isPermaLink="false">https://homey.app/a/net.jablotron.api</guid>
-      <enclosure url="https://apps.homeycdn.net/app/net.jablotron.api/5/39728f8e-48ab-40e1-a956-0f96d03d4b0e/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 23 Nov 2026 19:09:49 +0100</pubDate>
-    </item>
-    <item>
-      <title>Commodore</title>
-      <link>https://homey.app/a/com.github.moogblob.commodore</link>
-      <description>Bring the breadbin home</description>
-      <author>noreply@homey.app (Johan Klintberg)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.github.moogblob.commodore</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.github.moogblob.commodore/5/06bced25-652c-423a-8f47-6024722f8f01/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 23 Nov 2026 19:09:49 +0100</pubDate>
-    </item>
-    <item>
-      <title>Battery to Tibber</title>
-      <link>https://homey.app/a/app.socbridge.ev9</link>
-      <description>Let your charging plan follow your car battery</description>
-      <author>noreply@homey.app (Christian Klauser)</author>
-      <guid isPermaLink="false">https://homey.app/a/app.socbridge.ev9</guid>
-      <enclosure url="https://apps.homeycdn.net/app/app.socbridge.ev9/3/af31a36e-c575-4206-bea5-26bc585dd79e/assets/images/battery-tibber-large.png" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 25 Nov 2026 17:10:57 +0100</pubDate>
-    </item>
-    <item>
-      <title>Changan Deepal (Unofficial)</title>
-      <link>https://homey.app/a/com.github.hrkvalvik.deepal</link>
-      <description>Keep an eye on your car and control it from your smart home</description>
-      <author>noreply@homey.app (Trond-Daniel Kvalvik)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.github.hrkvalvik.deepal</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.github.hrkvalvik.deepal/2/e50e784c-7ba2-4691-9f43-4719c1364112/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 13:11:56 +0100</pubDate>
-    </item>
-    <item>
-      <title>Auk</title>
-      <link>https://homey.app/a/org.barelysufficient.auk</link>
-      <description>Follow and control your Auk indoor garden</description>
-      <author>noreply@homey.app (Ole Markus With)</author>
-      <guid isPermaLink="false">https://homey.app/a/org.barelysufficient.auk</guid>
-      <enclosure url="https://apps.homeycdn.net/app/org.barelysufficient.auk/5/69eca759-3e9d-4f65-bb8e-c45d4c2c6e9b/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 15:09:09 +0100</pubDate>
-    </item>
-    <item>
-      <title>TOG Sense</title>
-      <link>https://homey.app/a/nl.rilaahq.togsense</link>
-      <description>Which bodysuit, sleepsuit and TOG sleeping bag your baby needs tonight</description>
-      <author>noreply@homey.app (Rilaa)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.rilaahq.togsense</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.rilaahq.togsense/1/7f92ca61-d36b-4a86-89c7-a1b7a553df53/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 17:09:17 +0100</pubDate>
-    </item>
-    <item>
-      <title>Charge Point Finder NL</title>
-      <link>https://homey.app/a/nl.jeffreydebruijn.chargepoints</link>
-      <description>See which public charging point near you is free, and what it costs.</description>
-      <author>noreply@homey.app (JdeB Web Solutions)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.jeffreydebruijn.chargepoints</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.jeffreydebruijn.chargepoints/2/06510ecb-aa7f-4c5b-be96-fa9c4a77be2e/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 17:09:17 +0100</pubDate>
-    </item>
-    <item>
-      <title>Mealie</title>
-      <link>https://homey.app/a/be.functor.mealie</link>
-      <description>What's for dinner? Your menu, always at hand</description>
-      <author>noreply@homey.app (Kenny Moens)</author>
-      <guid isPermaLink="false">https://homey.app/a/be.functor.mealie</guid>
-      <enclosure url="https://apps.homeycdn.net/app/be.functor.mealie/4/9f2a96e0-b265-4bc7-85e6-a2d67a7c6fdd/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 19:09:33 +0100</pubDate>
-    </item>
     <item>
       <title>SAMDUO</title>
       <link>https://homey.app/a/com.samduo</link>
@@ -463,6 +382,87 @@
       <guid isPermaLink="false">https://homey.app/a/il.co.switcher.home</guid>
       <enclosure url="https://apps.homeycdn.net/app/il.co.switcher.home/10/df6fbe6c-c6c9-4633-9825-d3cf7d86a4b9/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Thu, 17 Dec 2026 13:31:45 +0100</pubDate>
+    </item>
+    <item>
+      <title>MelPump</title>
+      <link>https://homey.app/a/io.github.marlark.melpump</link>
+      <description>Cozy at home, in control of your energy</description>
+      <author>noreply@homey.app (Ted Dÿring)</author>
+      <guid isPermaLink="false">https://homey.app/a/io.github.marlark.melpump</guid>
+      <enclosure url="https://apps.homeycdn.net/app/io.github.marlark.melpump/5/316cab0e-3219-4263-ada3-1727c41c5c65/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
+    </item>
+    <item>
+      <title>FreeboxPlan</title>
+      <link>https://homey.app/a/fr.cpistre.freeboxplan</link>
+      <description>Your home network, Wi-Fi and repeaters, always in good shape</description>
+      <author>noreply@homey.app (Christophe Pistre)</author>
+      <guid isPermaLink="false">https://homey.app/a/fr.cpistre.freeboxplan</guid>
+      <enclosure url="https://apps.homeycdn.net/app/fr.cpistre.freeboxplan/1/1515fe42-aa9b-471c-82ec-8901f3ade41d/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
+    </item>
+    <item>
+      <title>OneTV Connect</title>
+      <link>https://homey.app/a/com.onetvconnect.onetv</link>
+      <description>Your channels, movies and series, one tap away</description>
+      <author>noreply@homey.app (Jonathan Munier)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.onetvconnect.onetv</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.onetvconnect.onetv/3/750bb398-ff83-4084-b86e-877bc08ad10b/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
+    </item>
+    <item>
+      <title>ekey bionyx</title>
+      <link>https://homey.app/a/nl.xenon62.ekey</link>
+      <description>Know who is at the door with every fingerprint</description>
+      <author>noreply@homey.app (Paul Persoon-van Klooster)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.xenon62.ekey</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.xenon62.ekey/2/aa07d85f-bf3b-49ad-8ef2-fda5d4e8ad6a/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
+    </item>
+    <item>
+      <title>Lossless Radio</title>
+      <link>https://homey.app/a/com.losslessradio</link>
+      <description>Great-sounding radio in every room</description>
+      <author>noreply@homey.app (Lennart den Bakker)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.losslessradio</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.losslessradio/19/6bb397af-6559-4635-a46d-7f1ab723a2ec/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
+    </item>
+    <item>
+      <title>Lucande RF Bridge</title>
+      <link>https://homey.app/a/com.rickd.lucanderfbridge</link>
+      <description>Your ceiling light, now part of the rest of your home.</description>
+      <author>noreply@homey.app (Richard Dubs)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.rickd.lucanderfbridge</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.rickd.lucanderfbridge/3/eef3dfc1-8fb5-48fe-9fad-e2625981c723/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
+    </item>
+    <item>
+      <title>Ziggo Monitor</title>
+      <link>https://homey.app/a/com.dezware.ziggo-monitor</link>
+      <description>Monitor your Ziggo connection and turn network insights into smart home automations.</description>
+      <author>noreply@homey.app (dez ware)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.dezware.ziggo-monitor</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.dezware.ziggo-monitor/4/405b6d12-66bc-4b27-9e5f-1d67e69e4e48/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
+    </item>
+    <item>
+      <title>EZVIZ</title>
+      <link>https://homey.app/a/be.ezvizcommunity</link>
+      <description>Keep an eye on your home and see who is at the door.</description>
+      <author>noreply@homey.app (Danny van Soerland)</author>
+      <guid isPermaLink="false">https://homey.app/a/be.ezvizcommunity</guid>
+      <enclosure url="https://apps.homeycdn.net/app/be.ezvizcommunity/12/e49be8d7-66cb-4857-bbf6-f3120e7f97a3/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
+    </item>
+    <item>
+      <title>4HEAT Pellet Stove</title>
+      <link>https://homey.app/a/nl.kefje00.4heat</link>
+      <description>Come home to a warm room, ready and waiting.</description>
+      <author>noreply@homey.app (Kevin Vullings)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.kefje00.4heat</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.kefje00.4heat/12/2da24b96-a597-4844-bf99-0b8c5d00e5ef/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
     </item>
   </channel>
 </rss>
