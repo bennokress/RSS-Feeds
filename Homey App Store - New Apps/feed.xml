@@ -12,26 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:51:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:39:53 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>SAMDUO</title>
-      <link>https://homey.app/a/com.samduo</link>
-      <description>Connects Samduo balcony energy storage devices.</description>
-      <author>noreply@homey.app (SAMDUO)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.samduo</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.samduo/1/18a03ead-8d4b-41bb-8341-0617938840de/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 27 Nov 2026 11:08:31 +0100</pubDate>
-    </item>
-    <item>
-      <title>Dimplex e-MatriX</title>
-      <link>https://homey.app/a/com.dimplex.ematrix</link>
-      <description>Local control for Dimplex e-MatriX electric fireplaces via LAN and Bluetooth.</description>
-      <author>noreply@homey.app (Harm Jonkers)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.dimplex.ematrix</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.dimplex.ematrix/2/daea1166-6df2-417a-b9fa-adf63ea6d069/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 27 Nov 2026 13:12:22 +0100</pubDate>
-    </item>
     <item>
       <title>Multikit</title>
       <link>https://homey.app/a/dev.charlesderidder.multikit</link>
@@ -463,6 +445,24 @@
       <guid isPermaLink="false">https://homey.app/a/nl.kefje00.4heat</guid>
       <enclosure url="https://apps.homeycdn.net/app/nl.kefje00.4heat/12/2da24b96-a597-4844-bf99-0b8c5d00e5ef/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
+    </item>
+    <item>
+      <title>Philips HomeID</title>
+      <link>https://homey.app/a/com.philips.homeid</link>
+      <description>From morning coffee to cleaner air, keep everyday routines in sync.</description>
+      <author>noreply@homey.app (Uğur BENEK)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.philips.homeid</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.philips.homeid/9/5fd7c586-4d5e-429a-85b7-321418e027aa/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 18 Dec 2026 19:39:51 +0100</pubDate>
+    </item>
+    <item>
+      <title>Dahua</title>
+      <link>https://homey.app/a/com.ceedee.dahuanvr</link>
+      <description>Know what happens around your home</description>
+      <author>noreply@homey.app (Dawid Stryjewski)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.ceedee.dahuanvr</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.ceedee.dahuanvr/8/4999cd43-8da8-49c7-8095-5ae1c055fd15/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 18 Dec 2026 19:39:51 +0100</pubDate>
     </item>
   </channel>
 </rss>
