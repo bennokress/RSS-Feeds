@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:44:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:22:40 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Mannheim am Trevelyan-Abend zu stark</title>
-      <link>https://www.aev-panther.de/artikel/mannheim-am-trevelyan-abend-zu-stark/01a145b7-a012-7ad6-bcde-5891de939e12</link>
-      <description>Keine Punkte am Trevelyan-Abend! Die Augsburger Panther konnten sich gegen die Adler Mannheim für eine über weite Strecken starke Leistung in der PENNY DEL nicht belohnen und unterlagen mit 3:6. Die T…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/mannheim-am-trevelyan-abend-zu-stark/01a145b7-a012-7ad6-bcde-5891de939e12</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a145b7-a012-7ad6-bcde-5891de939e12.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 16 Oct 2026 22:08:00 +0200</pubDate>
-    </item>
     <item>
       <title>Bittere Niederlage im Panther-Duell</title>
       <link>https://www.aev-panther.de/artikel/bittere-niederlage-im-panther-duell/01a14f32-4c92-7780-ac95-59a206947ad3</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/augsburg-steht-weiter-treu-hinter-den-panthern/01a28303-ffb0-7ed0-90c1-0ac148215c93</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a28303-ffb0-7ed0-90c1-0ac148215c93.jpg" length="0" type="image/jpeg"/>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Panther wollen gegen Krefeld nachlegen</title>
+      <link>https://www.aev-panther.de/artikel/panther-wollen-gegen-krefeld-nachlegen/01a283c6-e197-781d-b02f-e099ca6a41db</link>
+      <description>Mit zwei Heimspielen eröffnen die Augsburger Panther an diesem Wochenende ihre zweite Hälfte der PENNY DEL-Hauptrunde 2026-27. Am Freitagabend sind um 19:30 Uhr die Krefeld Pinguine im ausverkauften C…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-wollen-gegen-krefeld-nachlegen/01a283c6-e197-781d-b02f-e099ca6a41db</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a283c6-e197-781d-b02f-e099ca6a41db.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
