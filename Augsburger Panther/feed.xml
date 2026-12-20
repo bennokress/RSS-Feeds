@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:46:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:49:47 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Sebastian Zwickl für U20-Maßnahme nominiert</title>
-      <link>https://www.aev-panther.de/artikel/sebastian-zwickl-fuer-u20-massnahme-nominiert/01a15db9-5781-74b5-b955-fc0bb20900c4</link>
-      <description>Die U20-Nationalmannschaft reist nach Finnland, mit an Bord ist auch PantherstürmerSebastian Zwickl. Am Mittwoch, den 4. November 2026, bezieht das Team um U20-Bundestrainer Tobias Abstreiter in Vieru…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/sebastian-zwickl-fuer-u20-massnahme-nominiert/01a15db9-5781-74b5-b955-fc0bb20900c4</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a15db9-5781-74b5-b955-fc0bb20900c4.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 21 Oct 2026 11:05:00 +0200</pubDate>
-    </item>
     <item>
       <title>Die ewige 24 | Jersey Retirement T.J. Trevelyan</title>
       <link>https://www.aev-panther.de/artikel/die-ewige-24-jersey-retirement-t-j-trevelyan/01a15ee6-dfc5-7329-a6d0-2865dafd7b01</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/flagge-zeigen-fuer-die-kartei-der-not/01a28329-f946-7c58-b2f9-0920843125a6</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a28329-f946-7c58-b2f9-0920843125a6.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sat, 19 Dec 2026 11:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Flagge zeigend zum Heimsieg gegen Bremerhaven</title>
+      <link>https://www.aev-panther.de/artikel/flagge-zeigend-zum-heimsieg-gegen-bremerhaven/01a28498-04cb-79ab-8f47-234ab204e776</link>
+      <description>Teil zwei des Heimspielwochenendes. Am Sonntagnachmittag empfangen die Augsburger Panther in der Partie des 28. Spieltags der PENNY DEL die Fischtown Pinguins im Curt-Frenzel-Stadion. Das Eröffnungsbu…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/flagge-zeigend-zum-heimsieg-gegen-bremerhaven/01a28498-04cb-79ab-8f47-234ab204e776</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a28498-04cb-79ab-8f47-234ab204e776.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
