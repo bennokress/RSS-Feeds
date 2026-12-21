@@ -12,89 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:07:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:28:29 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Aritech ATS</title>
-      <link>https://homey.app/a/au.com.aritech.ats</link>
-      <description>Extending professional security into intelligent home automation.</description>
-      <author>noreply@homey.app (Ignaece Bliekendaal)</author>
-      <guid isPermaLink="false">https://homey.app/a/au.com.aritech.ats</guid>
-      <enclosure url="https://apps.homeycdn.net/app/au.com.aritech.ats/4/66f39246-0e4d-4717-9755-361cf6318a33/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 27 Nov 2026 17:08:47 +0100</pubDate>
-    </item>
-    <item>
-      <title>Dru Fireplace</title>
-      <link>https://homey.app/a/nl.drufireplace</link>
-      <description>Light your gas fireplace safely with one slide</description>
-      <author>noreply@homey.app (Elmar Kouwenhoven)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.drufireplace</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.drufireplace/8/c9885bed-6a73-4a4f-9fb6-e23a15270d4c/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 03 Dec 2026 22:21:35 +0100</pubDate>
-    </item>
-    <item>
-      <title>HomeBar</title>
-      <link>https://homey.app/a/be.titansofindustry.homebar</link>
-      <description>Your home and your Mac, working as one.</description>
-      <author>noreply@homey.app (Tim Broddin)</author>
-      <guid isPermaLink="false">https://homey.app/a/be.titansofindustry.homebar</guid>
-      <enclosure url="https://apps.homeycdn.net/app/be.titansofindustry.homebar/5/2ae3436e-12a7-4f01-89cd-ce23b5fe304c/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 03 Dec 2026 22:21:35 +0100</pubDate>
-    </item>
-    <item>
-      <title>Virtual Blinds</title>
-      <link>https://homey.app/a/com.virtualblinds</link>
-      <description>Combine two relays into one virtual controller</description>
-      <author>noreply@homey.app (Dmitrii M)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.virtualblinds</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.virtualblinds/1/71c54915-fc08-4ba6-a8e3-dba28a61b8b7/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 03 Dec 2026 22:21:35 +0100</pubDate>
-    </item>
-    <item>
-      <title>Doorcy</title>
-      <link>https://homey.app/a/nl.doorcy</link>
-      <description>Let your Doorcy installation work together with your smart home</description>
-      <author>noreply@homey.app (Rob Groenendaal)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.doorcy</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.doorcy/1/844a3159-5468-4b59-b746-7d7d449ff135/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 04 Dec 2026 21:25:05 +0100</pubDate>
-    </item>
-    <item>
-      <title>Ablago</title>
-      <link>https://homey.app/a/app.ablago.clients.homey</link>
-      <description>New mail, to-dos and overdue items from Ablago, your self-hosted document filing</description>
-      <author>noreply@homey.app (Thomas Meissner)</author>
-      <guid isPermaLink="false">https://homey.app/a/app.ablago.clients.homey</guid>
-      <enclosure url="https://apps.homeycdn.net/app/app.ablago.clients.homey/3/61a164cf-81c2-4f0c-bcb6-26086196ba43/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 04 Dec 2026 21:25:05 +0100</pubDate>
-    </item>
-    <item>
-      <title>Anker SOLIX Power Stations</title>
-      <link>https://homey.app/a/com.solix.powerstation</link>
-      <description>Keep an eye on your power station and let your Flows switch its outputs.</description>
-      <author>noreply@homey.app (Michel Helsdingen)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.solix.powerstation</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.solix.powerstation/2/6a43dbe1-2b6a-4626-b22d-7c4218245816/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 07 Dec 2026 15:46:27 +0100</pubDate>
-    </item>
-    <item>
-      <title>Meritwatt EMS Planner</title>
-      <link>https://homey.app/a/org.meritwatt.ems.planner</link>
-      <description>Plans your battery, EV charger, solar and heat pump around the cheapest energy</description>
-      <author>noreply@homey.app (Merit Watt)</author>
-      <guid isPermaLink="false">https://homey.app/a/org.meritwatt.ems.planner</guid>
-      <enclosure url="https://apps.homeycdn.net/app/org.meritwatt.ems.planner/4/3fda7949-30aa-45f2-b771-49eb3fd128a7/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 07 Dec 2026 15:46:27 +0100</pubDate>
-    </item>
-    <item>
-      <title>Ziggo Next</title>
-      <link>https://homey.app/a/nl.koos.ziggonextpoc</link>
-      <description>Bring your television routine into your Flows.</description>
-      <author>noreply@homey.app (Koos Slachter)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.koos.ziggonextpoc</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.koos.ziggonextpoc/3/3ed3d570-f119-4a36-88d1-ace95b3dd65e/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 07 Dec 2026 15:46:27 +0100</pubDate>
-    </item>
     <item>
       <title>Home Connect (Local)</title>
       <link>https://homey.app/a/codes.lucasvdh.homeconnect</link>
@@ -463,6 +382,87 @@
       <guid isPermaLink="false">https://homey.app/a/fr.sncf.trains</guid>
       <enclosure url="https://apps.homeycdn.net/app/fr.sncf.trains/1/832c41c4-32bf-448f-8c4d-e1978dce2e54/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 15:07:45 +0100</pubDate>
+    </item>
+    <item>
+      <title>Linklemo</title>
+      <link>https://homey.app/a/com.xcthings</link>
+      <description>Affordable home security</description>
+      <author>noreply@homey.app (Sven Serlier)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.xcthings</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.xcthings/2/5bd03654-809a-406c-bc05-8f16a8af352e/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>Snapmaker</title>
+      <link>https://homey.app/a/nl.gykm.snapmaker</link>
+      <description>Keep an eye on every layer</description>
+      <author>noreply@homey.app (Remco Gykm)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.gykm.snapmaker</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.gykm.snapmaker/1/d69729f0-6a9d-4836-9bd0-3794f21b2c5d/assets/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>Heatmiser</title>
+      <link>https://homey.app/a/be.heatmiserneo</link>
+      <description>Every room warm when you want it.</description>
+      <author>noreply@homey.app (Danny van Soerland)</author>
+      <guid isPermaLink="false">https://homey.app/a/be.heatmiserneo</guid>
+      <enclosure url="https://apps.homeycdn.net/app/be.heatmiserneo/8/9eeaa1ce-7626-4282-ba89-9f92e57d6125/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>CleverTouch</title>
+      <link>https://homey.app/a/eu.lvi.e3</link>
+      <description>Comfortable warmth, room by room</description>
+      <author>noreply@homey.app (Lars Håkan)</author>
+      <guid isPermaLink="false">https://homey.app/a/eu.lvi.e3</guid>
+      <enclosure url="https://apps.homeycdn.net/app/eu.lvi.e3/2/b360e913-bb1d-493c-8627-576b7c60e15e/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>Affald DK</title>
+      <link>https://homey.app/a/com.thomassidor.affalddk</link>
+      <description>Know when your bins are emptied – waste pickup days for Danish municipalities</description>
+      <author>noreply@homey.app (Thomas R. Sidor)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.thomassidor.affalddk</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.thomassidor.affalddk/3/e0b59a33-4df9-43f8-9716-3f26920b7fc7/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>AIMLAPI Toolkit</title>
+      <link>https://homey.app/a/com.aimlapi.toolkit</link>
+      <description>Ask any AI model, generate images, speech and video from your Flows, with your own AIMLAPI key.</description>
+      <author>noreply@homey.app (Maxim Naegels)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.aimlapi.toolkit</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.aimlapi.toolkit/5/0b335ec1-7b1b-4abd-bfc1-4466bcddc4e5/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>Pixel Curtain</title>
+      <link>https://homey.app/a/com.sokesekken.pixelcurtain</link>
+      <description>Turn your LED net curtain into a living display</description>
+      <author>noreply@homey.app (Sverre Rakkenes)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.sokesekken.pixelcurtain</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.sokesekken.pixelcurtain/5/3643aadf-c330-4967-a25a-236e5d6615f2/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>SenseShare</title>
+      <link>https://homey.app/a/nl.senseshare</link>
+      <description>Put your neighbourhood on the map with the sensors you already have</description>
+      <author>noreply@homey.app (Jan-Kees de Rijke)</author>
+      <guid isPermaLink="false">https://homey.app/a/nl.senseshare</guid>
+      <enclosure url="https://apps.homeycdn.net/app/nl.senseshare/6/5574759c-1a34-4cc0-88ed-b2740a6b7fbe/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>iPixel LED</title>
+      <link>https://homey.app/a/com.KyleMichiels.iPixelLED-Bluetooth</link>
+      <description>Bring your LED display to life with messages, pictures and animations</description>
+      <author>noreply@homey.app (Kyle Michiels)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.KyleMichiels.iPixelLED-Bluetooth</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.KyleMichiels.iPixelLED-Bluetooth/15/b14e1f07-b8e0-4e4c-b8f6-8fe7cbf1ddac/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
     </item>
   </channel>
 </rss>
