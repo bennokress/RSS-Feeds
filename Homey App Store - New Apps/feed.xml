@@ -12,35 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:28:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:37:15 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Home Connect (Local)</title>
-      <link>https://homey.app/a/codes.lucasvdh.homeconnect</link>
-      <description>Keep your Bosch and Siemens appliances connected, even without the cloud</description>
-      <author>noreply@homey.app (Lucas van der Have)</author>
-      <guid isPermaLink="false">https://homey.app/a/codes.lucasvdh.homeconnect</guid>
-      <enclosure url="https://apps.homeycdn.net/app/codes.lucasvdh.homeconnect/8/a0c67f42-26fe-41e2-8e46-33d04088953f/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Mon, 07 Dec 2026 15:46:27 +0100</pubDate>
-    </item>
-    <item>
-      <title>ClimaWise</title>
-      <link>https://homey.app/a/com.roypedrinis.climawise</link>
-      <description>Comfortable rooms, gentle heat pumps and smarter energy use.</description>
-      <author>noreply@homey.app (Roy PEDRINIS)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.roypedrinis.climawise</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.roypedrinis.climawise/2/4ec450d6-4afa-4f17-a0d2-6c0e9866586a/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 08 Dec 2026 05:50:20 +0100</pubDate>
-    </item>
-    <item>
-      <title>Zendure Classic</title>
-      <link>https://homey.app/a/com.andresensoft.zendureclassic</link>
-      <description>Follow your sunshine from panel to battery to home</description>
-      <author>noreply@homey.app (Lars Andresen)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.andresensoft.zendureclassic</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.andresensoft.zendureclassic/2/727ec158-1b6f-4325-a015-a1b70e59ac1d/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 08 Dec 2026 05:50:20 +0100</pubDate>
-    </item>
     <item>
       <title>Naviclim</title>
       <link>https://homey.app/a/be.lukdg.naviclim</link>
@@ -463,6 +436,33 @@
       <guid isPermaLink="false">https://homey.app/a/com.KyleMichiels.iPixelLED-Bluetooth</guid>
       <enclosure url="https://apps.homeycdn.net/app/com.KyleMichiels.iPixelLED-Bluetooth/15/b14e1f07-b8e0-4e4c-b8f6-8fe7cbf1ddac/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Mon, 21 Dec 2026 15:28:22 +0100</pubDate>
+    </item>
+    <item>
+      <title>Stroohm</title>
+      <link>https://homey.app/a/be.charlesarnaud.stroohm</link>
+      <description>Your home-charging refund, down to the cent</description>
+      <author>noreply@homey.app (Arnaud Charles)</author>
+      <guid isPermaLink="false">https://homey.app/a/be.charlesarnaud.stroohm</guid>
+      <enclosure url="https://apps.homeycdn.net/app/be.charlesarnaud.stroohm/3/4d8c1b48-9455-4a3e-a5a7-95f2342e75f9/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 14:37:13 +0100</pubDate>
+    </item>
+    <item>
+      <title>IL Device</title>
+      <link>https://homey.app/a/dev.ildevice.mqtt</link>
+      <description>Devices that describe themselves, at home in Homey</description>
+      <author>noreply@homey.app (3735943886)</author>
+      <guid isPermaLink="false">https://homey.app/a/dev.ildevice.mqtt</guid>
+      <enclosure url="https://apps.homeycdn.net/app/dev.ildevice.mqtt/7/8d9df22a-1ec9-4f9c-bd28-9e2a6cb991ed/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 14:37:13 +0100</pubDate>
+    </item>
+    <item>
+      <title>ThermoPlan</title>
+      <link>https://homey.app/a/fr.cpistre.thermoplan</link>
+      <description>Heating, air conditioning and fans, season by season</description>
+      <author>noreply@homey.app (Christophe Pistre)</author>
+      <guid isPermaLink="false">https://homey.app/a/fr.cpistre.thermoplan</guid>
+      <enclosure url="https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 14:37:13 +0100</pubDate>
     </item>
   </channel>
 </rss>
