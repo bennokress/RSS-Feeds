@@ -12,44 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:37:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:14:18 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Naviclim</title>
-      <link>https://homey.app/a/be.lukdg.naviclim</link>
-      <description>Perfect comfort in every room, all year round</description>
-      <author>noreply@homey.app (Luk De Groote)</author>
-      <guid isPermaLink="false">https://homey.app/a/be.lukdg.naviclim</guid>
-      <enclosure url="https://apps.homeycdn.net/app/be.lukdg.naviclim/5/652a0473-7fd8-4104-8329-028d8f6de1ab/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 08 Dec 2026 18:46:54 +0100</pubDate>
-    </item>
-    <item>
-      <title>ShadeWise</title>
-      <link>https://homey.app/a/com.roypedrinis.sunshade</link>
-      <description>Smart blinds that follow the sun, the heat and the forecast</description>
-      <author>noreply@homey.app (Roy PEDRINIS)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.roypedrinis.sunshade</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.roypedrinis.sunshade/11/1e8417fd-ea3b-480f-9534-a640dbc75d2c/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 18:41:01 +0100</pubDate>
-    </item>
-    <item>
-      <title>GardenWise</title>
-      <link>https://homey.app/a/com.roypedrinis.gardenwise</link>
-      <description>Water your garden only when it really needs it</description>
-      <author>noreply@homey.app (Roy PEDRINIS)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.roypedrinis.gardenwise</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.roypedrinis.gardenwise/3/0f383ac2-b157-4bfe-baba-06b93c5aaf45/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 09 Dec 2026 18:41:01 +0100</pubDate>
-    </item>
-    <item>
-      <title>Intuis Connect</title>
-      <link>https://homey.app/a/com.djp.intuisconnect</link>
-      <description>Bring room-by-room warmth to your routines</description>
-      <author>noreply@homey.app (JP D)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.djp.intuisconnect</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.djp.intuisconnect/2/5b842f29-5ca7-4579-8bd1-ca7c02567ad0/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 11 Dec 2026 02:11:10 +0100</pubDate>
-    </item>
     <item>
       <title>DUKA</title>
       <link>https://homey.app/a/dk.hjohansen.duka</link>
@@ -463,6 +427,42 @@
       <guid isPermaLink="false">https://homey.app/a/fr.cpistre.thermoplan</guid>
       <enclosure url="https://apps.homeycdn.net/app/fr.cpistre.thermoplan/3/0157cc36-f11a-4e04-9f18-879a86231ce2/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Tue, 22 Dec 2026 14:37:13 +0100</pubDate>
+    </item>
+    <item>
+      <title>Global Scheduler</title>
+      <link>https://homey.app/a/fr.cpistre.globalscheduler</link>
+      <description>Your home follows your rhythm, automatically</description>
+      <author>noreply@homey.app (Christophe Pistre)</author>
+      <guid isPermaLink="false">https://homey.app/a/fr.cpistre.globalscheduler</guid>
+      <enclosure url="https://apps.homeycdn.net/app/fr.cpistre.globalscheduler/3/b5e25277-9a60-4c9f-a71f-ecc4c6f69ddd/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 21:14:15 +0100</pubDate>
+    </item>
+    <item>
+      <title>Graph Widgets</title>
+      <link>https://homey.app/a/com.msd.graph</link>
+      <description>Turn your smart home data into clear visual trends.</description>
+      <author>noreply@homey.app (Michal Stráník)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.msd.graph</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.msd.graph/4/9f196962-7e78-4c59-8bf7-b11dc94718d4/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 21:14:15 +0100</pubDate>
+    </item>
+    <item>
+      <title>Zendure LAN</title>
+      <link>https://homey.app/a/com.dezware.zendure</link>
+      <description>Zendure – Controlled via LAN, no internet needed !</description>
+      <author>noreply@homey.app (dez ware)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.dezware.zendure</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.dezware.zendure/28/ab68d7fc-9a09-44e0-9d6c-9bfa0a728b3b/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 21:14:15 +0100</pubDate>
+    </item>
+    <item>
+      <title>Pocket Aquarium</title>
+      <link>https://homey.app/a/com.nielsvanbrakel.aquarium</link>
+      <description>Grow a cozy aquarium from garden pond to deep sea, right on your dashboard</description>
+      <author>noreply@homey.app (Niels van Brakel)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.nielsvanbrakel.aquarium</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.nielsvanbrakel.aquarium/2/7e91cd26-da55-434c-a044-701cb274092c/assets/images/large.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 21:14:15 +0100</pubDate>
     </item>
   </channel>
 </rss>
