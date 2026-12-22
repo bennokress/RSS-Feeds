@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:53:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:42:50 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Panther müssen weiter auf Sean Malone verzichten</title>
-      <link>https://www.aev-panther.de/artikel/panther-muessen-weiter-auf-sean-malone-verzichten/01a167ef-be83-73e7-8fd1-7e26ef0b48d1</link>
-      <description>Sean Malonebleibt der Pechvogel der bisherigen Saison. Die Hoffnungen auf eine Rückkehr des Mittelstürmers noch vor der Deutschland Cup-Pause haben sich ob seiner hartnäckigen Oberkörperverletzung end…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-muessen-weiter-auf-sean-malone-verzichten/01a167ef-be83-73e7-8fd1-7e26ef0b48d1</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a167ef-be83-73e7-8fd1-7e26ef0b48d1.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 23 Oct 2026 10:45:00 +0200</pubDate>
-    </item>
     <item>
       <title>Panther verlieren knapp beim Meister</title>
       <link>https://www.aev-panther.de/artikel/panther-verlieren-knapp-beim-meister/01a169cf-1364-796c-85d0-370b7d263e58</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-holen-vierten-heimsieg-in-folge/01a293ba-70d3-7aa9-a79c-7f895483bff7</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a293ba-70d3-7aa9-a79c-7f895483bff7.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sun, 20 Dec 2026 17:03:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Kyle Mayhew im Interview</title>
+      <link>https://www.aev-panther.de/artikel/kyle-mayhew-im-interview/01a2885d-a0d2-7b88-a769-5f0665c26cfd</link>
+      <description>Nach Panther-Siegen tanzt er auf dem Eis. Er wurde emotional, als die Anaheim Ducks den Stanley Cup gewannen und als Denver den College-Titel holte. In seiner zweiten Saison in Augsburg spricht Vertei…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/kyle-mayhew-im-interview/01a2885d-a0d2-7b88-a769-5f0665c26cfd</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a2885d-a0d2-7b88-a769-5f0665c26cfd.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
