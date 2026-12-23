@@ -12,17 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:14:18 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:38:15 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>DUKA</title>
-      <link>https://homey.app/a/dk.hjohansen.duka</link>
-      <description>Fresh air, on your schedule.</description>
-      <author>noreply@homey.app (Søren Johansen)</author>
-      <guid isPermaLink="false">https://homey.app/a/dk.hjohansen.duka</guid>
-      <enclosure url="https://apps.homeycdn.net/app/dk.hjohansen.duka/3/70f1fab1-30d8-4a30-8185-35488333efe1/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 11 Dec 2026 02:11:10 +0100</pubDate>
-    </item>
     <item>
       <title>RISCO LightSYS</title>
       <link>https://homey.app/a/com.risco.lightsys</link>
@@ -463,6 +454,15 @@
       <guid isPermaLink="false">https://homey.app/a/com.nielsvanbrakel.aquarium</guid>
       <enclosure url="https://apps.homeycdn.net/app/com.nielsvanbrakel.aquarium/2/7e91cd26-da55-434c-a044-701cb274092c/assets/images/large.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 22 Dec 2026 21:14:15 +0100</pubDate>
+    </item>
+    <item>
+      <title>Brink Local eBUS</title>
+      <link>https://homey.app/a/com.local.brink400</link>
+      <description>Fresh air, controlled locally</description>
+      <author>noreply@homey.app (Paul van Ek)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.local.brink400</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.local.brink400/2/429e5aca-bdd4-4b9f-b5b3-d33320bf9aa1/assets/images/home-v3-large.png" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 23 Dec 2026 23:38:15 +0100</pubDate>
     </item>
   </channel>
 </rss>
