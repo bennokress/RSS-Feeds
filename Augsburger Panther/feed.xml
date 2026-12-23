@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:42:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:18:20 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Panther verlieren knapp beim Meister</title>
-      <link>https://www.aev-panther.de/artikel/panther-verlieren-knapp-beim-meister/01a169cf-1364-796c-85d0-370b7d263e58</link>
-      <description>Die Augsburger Panther mussten in der Saison 2026-27 in der PENNY DEL die dritte Niederlage in Folge hinnehmen. Bei den Eisbären Berlin war der AEV über weite Strecken mindestens ebenbürtig, verlor am…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-verlieren-knapp-beim-meister/01a169cf-1364-796c-85d0-370b7d263e58</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a169cf-1364-796c-85d0-370b7d263e58.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 23 Oct 2026 21:52:00 +0200</pubDate>
-    </item>
     <item>
       <title>Straubing Tigers zu Gast im CFS</title>
       <link>https://www.aev-panther.de/artikel/straubing-tigers-zu-gast-im-cfs/01a162c1-0919-7f4f-9824-cfc9d8f81dea</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/kyle-mayhew-im-interview/01a2885d-a0d2-7b88-a769-5f0665c26cfd</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a2885d-a0d2-7b88-a769-5f0665c26cfd.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 22 Dec 2026 10:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Panther verlängern mit Tim Wohlgemuth</title>
+      <link>https://www.aev-panther.de/artikel/panther-verlaengern-mit-tim-wohlgemuth/01a29df0-4aa1-79be-90cb-35fd62ac4bb9</link>
+      <description>Kurz vor dem Weihnachtsfest vermeldet der PENNY DEL-Club die erste Personalentscheidung für die Saison 2027-28: Die Augsburger Panther haben den Vertrag mit ihrem CenterTim Wohlgemuthverlängert. Der A…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-verlaengern-mit-tim-wohlgemuth/01a29df0-4aa1-79be-90cb-35fd62ac4bb9</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a29df0-4aa1-79be-90cb-35fd62ac4bb9.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
