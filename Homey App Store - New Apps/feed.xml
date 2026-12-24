@@ -12,17 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:48:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:56:32 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Mahlkönig Sync</title>
-      <link>https://homey.app/a/nl.stefanrenne.mahlkonig-sync</link>
-      <description>Every grind and every shot, tracked for you.</description>
-      <author>noreply@homey.app (Stefan Renne)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.stefanrenne.mahlkonig-sync</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.stefanrenne.mahlkonig-sync/2/57caa305-dacf-4f1b-8d4a-a9b21b8114ab/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
-    </item>
     <item>
       <title>Wallbox EV</title>
       <link>https://homey.app/a/nl.luukschakenraad.wallbox</link>
@@ -463,6 +454,15 @@
       <guid isPermaLink="false">https://homey.app/a/com.atxgroupe.airzone</guid>
       <enclosure url="https://apps.homeycdn.net/app/com.atxgroupe.airzone/3/f48b35bf-c1a2-49bd-a652-c31ddfa4b7cc/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Thu, 24 Dec 2026 20:48:34 +0100</pubDate>
+    </item>
+    <item>
+      <title>Aico HomeLINK</title>
+      <link>https://homey.app/a/uk.co.zarb.aico</link>
+      <description>See device health and stay ahead of maintenance.</description>
+      <author>noreply@homey.app (Justin Zarb)</author>
+      <guid isPermaLink="false">https://homey.app/a/uk.co.zarb.aico</guid>
+      <enclosure url="https://apps.homeycdn.net/app/uk.co.zarb.aico/2/7293950d-7016-409b-ac14-d47498c2b137/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Fri, 25 Dec 2026 00:56:32 +0100</pubDate>
     </item>
   </channel>
 </rss>
