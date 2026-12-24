@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:05:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:35:09 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>AEV unterliegt gegen Straubing</title>
-      <link>https://www.aev-panther.de/artikel/aev-unterliegt-gegen-straubing/01a173a1-a99c-7c27-a4d5-5d74110b0b62</link>
-      <description>Die Augsburger Panther mussten in der PENNY DEL trotz einer erneut ansprechenden Leistung bereits die vierte Niederlage in Folge hinnehmen. Gegen die Straubing Tigers unterlag der AEV im ausverkauften…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/aev-unterliegt-gegen-straubing/01a173a1-a99c-7c27-a4d5-5d74110b0b62</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a173a1-a99c-7c27-a4d5-5d74110b0b62.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 25 Oct 2026 19:05:00 +0100</pubDate>
-    </item>
     <item>
       <title>Liron Pellizzari für U18-Nationalmannschaft nominiert</title>
       <link>https://www.aev-panther.de/artikel/liron-pellizzari-fuer-u18-nationalmannschaft-nominiert/01a17de6-874d-784e-99b6-3cdbd6043446</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/drei-weitere-punkte-zu-weihnachten/01a2a452-2861-7c6c-b5fc-4a9417bd1e48</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a2a452-2861-7c6c-b5fc-4a9417bd1e48.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 23 Dec 2026 21:56:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Frohe Weihnachten</title>
+      <link>https://www.aev-panther.de/artikel/frohe-weihnachten/01a29e4e-acec-7ba6-821d-32c4387fd7ae</link>
+      <description>Weihnachten ist die Zeit, in der wir innehalten, auf das vergangene Jahr zurückblicken und uns bewusst machen, wie wertvoll Zusammenhalt, Gemeinschaft und gegenseitige Unterstützung sind. Und der Supp…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/frohe-weihnachten/01a29e4e-acec-7ba6-821d-32c4387fd7ae</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a29e4e-acec-7ba6-821d-32c4387fd7ae.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
