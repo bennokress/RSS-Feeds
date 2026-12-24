@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:18:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:05:37 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Straubing Tigers zu Gast im CFS</title>
-      <link>https://www.aev-panther.de/artikel/straubing-tigers-zu-gast-im-cfs/01a162c1-0919-7f4f-9824-cfc9d8f81dea</link>
-      <description>Die Augsburger Panther bestreiten am Sonntagnachmittag ihr erstes bayerisches Derby auf eigenem Eis in der PENNY DEL-Hauptrunde 2026-27. Um 16:30 Uhr ist Eröffnungsbully in der Partie gegen die Straub…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/straubing-tigers-zu-gast-im-cfs/01a162c1-0919-7f4f-9824-cfc9d8f81dea</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a162c1-0919-7f4f-9824-cfc9d8f81dea.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Sun, 25 Oct 2026 09:30:00 +0100</pubDate>
-    </item>
     <item>
       <title>AEV unterliegt gegen Straubing</title>
       <link>https://www.aev-panther.de/artikel/aev-unterliegt-gegen-straubing/01a173a1-a99c-7c27-a4d5-5d74110b0b62</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/panther-verlaengern-mit-tim-wohlgemuth/01a29df0-4aa1-79be-90cb-35fd62ac4bb9</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a29df0-4aa1-79be-90cb-35fd62ac4bb9.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Drei weitere Punkte zu Weihnachten!</title>
+      <link>https://www.aev-panther.de/artikel/drei-weitere-punkte-zu-weihnachten/01a2a452-2861-7c6c-b5fc-4a9417bd1e48</link>
+      <description>Die Augsburger Panther haben im dritten Duell der laufenden Saison in der PENNY DEL den ersten Sieg gegen die Kölner Haie eingefahren. Nach einer zu Beginn effizienten und insgesamt sehr abgeklärten L…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/drei-weitere-punkte-zu-weihnachten/01a2a452-2861-7c6c-b5fc-4a9417bd1e48</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a2a452-2861-7c6c-b5fc-4a9417bd1e48.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 23 Dec 2026 21:56:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
