@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:35:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:56:38 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Liron Pellizzari für U18-Nationalmannschaft nominiert</title>
-      <link>https://www.aev-panther.de/artikel/liron-pellizzari-fuer-u18-nationalmannschaft-nominiert/01a17de6-874d-784e-99b6-3cdbd6043446</link>
-      <description>Die U18-Männer-Nationalmannschaft empfängt Dänemark, Norwegen und die Slowakei zum Vier-Nationen-Turnier in Füssen. Bereits am Montag, den 2. November 2026, reist das Team um U18-Bundestrainer Andreas…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/liron-pellizzari-fuer-u18-nationalmannschaft-nominiert/01a17de6-874d-784e-99b6-3cdbd6043446</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a17de6-874d-784e-99b6-3cdbd6043446.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Tue, 27 Oct 2026 16:15:00 +0100</pubDate>
-    </item>
     <item>
       <title>Panther müssen auf D.J. Busdeker verzichten</title>
       <link>https://www.aev-panther.de/artikel/panther-muessen-auf-d-j-busdeker-verzichten/01a18246-676a-718c-a8dd-290057451c87</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/frohe-weihnachten/01a29e4e-acec-7ba6-821d-32c4387fd7ae</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a29e4e-acec-7ba6-821d-32c4387fd7ae.jpg" length="0" type="image/jpeg"/>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Bayerisches Derby im ausverkauften CFS</title>
+      <link>https://www.aev-panther.de/artikel/bayerisches-derby-im-ausverkauften-cfs/01a29802-917f-7682-aef2-5788c9abcb9c</link>
+      <description>Am Sonntagnachmittag um 14:00 Uhr treffen die Augsburger Panther im ausverkauften Curt-Frenzel-Stadion auf die Nürnberg Ice Tigers.</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/bayerisches-derby-im-ausverkauften-cfs/01a29802-917f-7682-aef2-5788c9abcb9c</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a29802-917f-7682-aef2-5788c9abcb9c.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
