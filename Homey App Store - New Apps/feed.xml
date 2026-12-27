@@ -12,17 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:56:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:46:19 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Wallbox EV</title>
-      <link>https://homey.app/a/nl.luukschakenraad.wallbox</link>
-      <description>Know why your Wallbox charges or waits</description>
-      <author>noreply@homey.app (Luuk Schakenraad)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.luukschakenraad.wallbox</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.luukschakenraad.wallbox/3/ad07c54c-07b9-4cba-bee1-9c729b66f30c/assets/images/large.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Wed, 16 Dec 2026 02:58:43 +0100</pubDate>
-    </item>
     <item>
       <title>Sentinels</title>
       <link>https://homey.app/a/com.gpm.sentinels</link>
@@ -463,6 +454,15 @@
       <guid isPermaLink="false">https://homey.app/a/uk.co.zarb.aico</guid>
       <enclosure url="https://apps.homeycdn.net/app/uk.co.zarb.aico/2/7293950d-7016-409b-ac14-d47498c2b137/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Fri, 25 Dec 2026 00:56:32 +0100</pubDate>
+    </item>
+    <item>
+      <title>Daikin Altherma (ESPAltherma)</title>
+      <link>https://homey.app/a/com.altherma.mqtt</link>
+      <description>Your heat pump's vital signs, live</description>
+      <author>noreply@homey.app (Danee de Kruyff)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.altherma.mqtt</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.altherma.mqtt/16/9ab7b60f-3452-4c70-92bf-135897c08108/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Sun, 27 Dec 2026 13:46:19 +0100</pubDate>
     </item>
   </channel>
 </rss>
