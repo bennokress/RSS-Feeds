@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:45:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:20:30 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Drei Panther beim Deutschland Cup</title>
-      <link>https://www.aev-panther.de/artikel/drei-panther-beim-deutschland-cup/01a18711-d1f8-7f16-853e-c8231f4ee172</link>
-      <description>Bundestrainer André Rankel hat seinen ersten Kader benannt: Für den Deutschland Cup 2026 vom 5. bis 8. November 2026 in Düsseldorf hat er 25 Spieler nominiert – drei Torhüter, acht Verteidiger und 14 …</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/drei-panther-beim-deutschland-cup/01a18711-d1f8-7f16-853e-c8231f4ee172</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a18711-d1f8-7f16-853e-c8231f4ee172.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 29 Oct 2026 11:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>AEV zurück auf der Siegesstraße!</title>
       <link>https://www.aev-panther.de/artikel/aev-zurueck-auf-der-siegesstrasse/01a188d2-bc35-7c23-ae54-42b507b16d31</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/aev-verliert-hochklassiges-letztes-heimspiel-2026/01a2b7c2-511a-78d0-b24a-69d1ea2d633a</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a2b7c2-511a-78d0-b24a-69d1ea2d633a.jpg" length="0" type="image/jpeg"/>
       <pubDate>Sun, 27 Dec 2026 17:04:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Nichts zu holen beim Meister</title>
+      <link>https://www.aev-panther.de/artikel/nichts-zu-holen-beim-meister/01a2c34c-12de-785f-962d-add5dc057d3c</link>
+      <description>Die Augsburger Panther haben das letzte Saisonspiel des Jahres 2026 in der PENNY DEL verloren. Bei Titelverteidiger Eisbären Berlin unterlag der AEV mit 0:4. Augsburg hatte dabei vor allem keine Antwo…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/nichts-zu-holen-beim-meister/01a2c34c-12de-785f-962d-add5dc057d3c</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a2c34c-12de-785f-962d-add5dc057d3c.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 29 Dec 2026 21:40:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
