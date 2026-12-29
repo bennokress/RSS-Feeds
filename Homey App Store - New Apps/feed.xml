@@ -12,44 +12,8 @@
       <link>https://homey.app/en-us/apps/homey-pro/</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:45:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:45:07 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>MelPump</title>
-      <link>https://homey.app/a/io.github.marlark.melpump</link>
-      <description>Cozy at home, in control of your energy</description>
-      <author>noreply@homey.app (Ted Dÿring)</author>
-      <guid isPermaLink="false">https://homey.app/a/io.github.marlark.melpump</guid>
-      <enclosure url="https://apps.homeycdn.net/app/io.github.marlark.melpump/5/316cab0e-3219-4263-ada3-1727c41c5c65/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
-    </item>
-    <item>
-      <title>FreeboxPlan</title>
-      <link>https://homey.app/a/fr.cpistre.freeboxplan</link>
-      <description>Your home network, Wi-Fi and repeaters, always in good shape</description>
-      <author>noreply@homey.app (Christophe Pistre)</author>
-      <guid isPermaLink="false">https://homey.app/a/fr.cpistre.freeboxplan</guid>
-      <enclosure url="https://apps.homeycdn.net/app/fr.cpistre.freeboxplan/1/1515fe42-aa9b-471c-82ec-8901f3ade41d/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
-    </item>
-    <item>
-      <title>OneTV Connect</title>
-      <link>https://homey.app/a/com.onetvconnect.onetv</link>
-      <description>Your channels, movies and series, one tap away</description>
-      <author>noreply@homey.app (Jonathan Munier)</author>
-      <guid isPermaLink="false">https://homey.app/a/com.onetvconnect.onetv</guid>
-      <enclosure url="https://apps.homeycdn.net/app/com.onetvconnect.onetv/3/750bb398-ff83-4084-b86e-877bc08ad10b/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
-    </item>
-    <item>
-      <title>ekey bionyx</title>
-      <link>https://homey.app/a/nl.xenon62.ekey</link>
-      <description>Know who is at the door with every fingerprint</description>
-      <author>noreply@homey.app (Paul Persoon-van Klooster)</author>
-      <guid isPermaLink="false">https://homey.app/a/nl.xenon62.ekey</guid>
-      <enclosure url="https://apps.homeycdn.net/app/nl.xenon62.ekey/2/aa07d85f-bf3b-49ad-8ef2-fda5d4e8ad6a/assets/images/large.png" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 17 Dec 2026 19:50:58 +0100</pubDate>
-    </item>
     <item>
       <title>Lossless Radio</title>
       <link>https://homey.app/a/com.losslessradio</link>
@@ -463,6 +427,42 @@
       <guid isPermaLink="false">https://homey.app/a/is.snjallt.pottastyring</guid>
       <enclosure url="https://apps.homeycdn.net/app/is.snjallt.pottastyring/5/8f3208a9-084f-4e20-b1d0-71ccf4a16a43/assets/images/large.png" length="0" type="image/jpeg"/>
       <pubDate>Mon, 28 Dec 2026 16:45:28 +0100</pubDate>
+    </item>
+    <item>
+      <title>KioskPanel</title>
+      <link>https://homey.app/a/com.lolpold.vibepanel</link>
+      <description>Your own AI-built dashboard on a wall tablet, as a device in Homey</description>
+      <author>noreply@homey.app (Leopold Junkers)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.lolpold.vibepanel</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.lolpold.vibepanel/7/6ef4a39e-f9cc-4bca-aa46-fb4f28a29062/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 29 Dec 2026 18:45:02 +0100</pubDate>
+    </item>
+    <item>
+      <title>Radioactivity Germany &amp; France</title>
+      <link>https://homey.app/a/com.rapinology.hradioactivite</link>
+      <description>The nearest official radiation probe, watched around the clock.</description>
+      <author>noreply@homey.app (Henri Dominique Rapin)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.rapinology.hradioactivite</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.rapinology.hradioactivite/1/9e4890f0-e239-40ef-a88b-eea6e2407155/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 29 Dec 2026 18:45:02 +0100</pubDate>
+    </item>
+    <item>
+      <title>Water Restrictions France</title>
+      <link>https://homey.app/a/com.rapinology.hsecheresse</link>
+      <description>Know before you water whether the drought rules allow it.</description>
+      <author>noreply@homey.app (Henri Dominique Rapin)</author>
+      <guid isPermaLink="false">https://homey.app/a/com.rapinology.hsecheresse</guid>
+      <enclosure url="https://apps.homeycdn.net/app/com.rapinology.hsecheresse/1/69f53843-9f1c-478d-bc84-8abf4fd7a968/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 29 Dec 2026 18:45:02 +0100</pubDate>
+    </item>
+    <item>
+      <title>Bosch HomeCom</title>
+      <link>https://homey.app/a/in.semar.bosch-homecom</link>
+      <description>Clean air that takes care of itself</description>
+      <author>noreply@homey.app (Sergey Margaritov)</author>
+      <guid isPermaLink="false">https://homey.app/a/in.semar.bosch-homecom</guid>
+      <enclosure url="https://apps.homeycdn.net/app/in.semar.bosch-homecom/8/af856c97-a57b-472c-90d7-33abbfcd7b70/assets/images/large.png" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 29 Dec 2026 18:45:02 +0100</pubDate>
     </item>
   </channel>
 </rss>
