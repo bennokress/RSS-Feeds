@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:20:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:57:13 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>AEV zurück auf der Siegesstraße!</title>
-      <link>https://www.aev-panther.de/artikel/aev-zurueck-auf-der-siegesstrasse/01a188d2-bc35-7c23-ae54-42b507b16d31</link>
-      <description>Die Augsburger Panther konnten nach vier Niederlagen in Folge in der PENNY DEL endlich wieder einen Sieg bejubeln. Gegen die Löwen Frankfurt war der AEV über weite Strecken das deutlich bessere Team, …</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/aev-zurueck-auf-der-siegesstrasse/01a188d2-bc35-7c23-ae54-42b507b16d31</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a188d2-bc35-7c23-ae54-42b507b16d31.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 29 Oct 2026 22:05:00 +0100</pubDate>
-    </item>
     <item>
       <title>Zwei Spiele Sperre für Max Glötzl</title>
       <link>https://www.aev-panther.de/artikel/zwei-spiele-sperre-fuer-max-gloetzl/01a18d37-39f0-70de-b6e7-f8f9c0dadc9f</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/nichts-zu-holen-beim-meister/01a2c34c-12de-785f-962d-add5dc057d3c</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a2c34c-12de-785f-962d-add5dc057d3c.jpg" length="0" type="image/jpeg"/>
       <pubDate>Tue, 29 Dec 2026 21:40:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Sonderzug aus Schwenningen erwartet</title>
+      <link>https://www.aev-panther.de/artikel/sonderzug-aus-schwenningen-erwartet/01a2bc19-f8d1-7a11-9140-dc713747ebde</link>
+      <description>Am Samstagabend eröffnen die Panther ihr Eishockeyjahr 2027 mit dem Heimspiel gegen Schwenningen. Die Wild Wings werden in Augsburg von knapp 1.000 eigenen Anhängern unterstützt, die sich mit dem Sond…</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/sonderzug-aus-schwenningen-erwartet/01a2bc19-f8d1-7a11-9140-dc713747ebde</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a2bc19-f8d1-7a11-9140-dc713747ebde.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Wed, 30 Dec 2026 10:30:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
