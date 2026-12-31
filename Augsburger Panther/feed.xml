@@ -12,16 +12,8 @@
       <link>https://www.aev-panther.de/panther/news</link>
     </image>
     <language>de</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:57:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:02:50 +0000</lastBuildDate>
     <ttl>120</ttl>
-    <item>
-      <title>Zwei Spiele Sperre für Max Glötzl</title>
-      <link>https://www.aev-panther.de/artikel/zwei-spiele-sperre-fuer-max-gloetzl/01a18d37-39f0-70de-b6e7-f8f9c0dadc9f</link>
-      <description>Maximilian Glötzlwurde vom Disziplinarausschuss der Deutschen Eishockey Liga (PENNY DEL) wegen eines Verstoßes gegen Regel 48 (Check gegen den Kopf- und Nackenbereich) in der Begegnung gegen die Löwen…</description>
-      <guid isPermaLink="false">https://www.aev-panther.de/artikel/zwei-spiele-sperre-fuer-max-gloetzl/01a18d37-39f0-70de-b6e7-f8f9c0dadc9f</guid>
-      <enclosure url="https://www.aev-panther.de/img/generated/article/01a18d37-39f0-70de-b6e7-f8f9c0dadc9f.jpg" length="0" type="image/jpeg"/>
-      <pubDate>Fri, 30 Oct 2026 17:00:00 +0100</pubDate>
-    </item>
     <item>
       <title>1878 SHOP in der Deutschland Cup-Pause geschlossen</title>
       <link>https://www.aev-panther.de/artikel/1878-shop-in-der-deutschland-cup-pause-geschlossen/01a191a6-8cda-7cad-acf7-1c570be9ba6c</link>
@@ -413,6 +405,14 @@
       <guid isPermaLink="false">https://www.aev-panther.de/artikel/sonderzug-aus-schwenningen-erwartet/01a2bc19-f8d1-7a11-9140-dc713747ebde</guid>
       <enclosure url="https://www.aev-panther.de/img/generated/article/01a2bc19-f8d1-7a11-9140-dc713747ebde.jpg" length="0" type="image/jpeg"/>
       <pubDate>Wed, 30 Dec 2026 10:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Danke für euren Support</title>
+      <link>https://www.aev-panther.de/artikel/danke-fuer-euren-support/01a2b768-7c1c-71b7-82cd-a7db2fa280a9</link>
+      <description>Wir verabschieden 2026! Hinter uns liegt ein Jahr voller Emotionen, unvergesslicher Momente und gemeinsamer Erlebnisse.</description>
+      <guid isPermaLink="false">https://www.aev-panther.de/artikel/danke-fuer-euren-support/01a2b768-7c1c-71b7-82cd-a7db2fa280a9</guid>
+      <enclosure url="https://www.aev-panther.de/img/generated/article/01a2b768-7c1c-71b7-82cd-a7db2fa280a9.jpg" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
